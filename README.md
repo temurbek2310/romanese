@@ -1,22 +1,18 @@
 <div align="center">
 
-<img src="docs/images/banner.webp" alt="The Course of Empire. Three paintings. One city. Its whole life in a single scroll." width="100%">
+<a href="https://temurbek2310.github.io/romanese/"><img src="docs/images/hero.webp" alt="The Course of Empire: the same city at noon, in the storm and in ruins. Three paintings. One city. Its whole life in a single scroll." width="100%"></a>
 
 <br><br>
 
-**A museum hall you walk through, a painting you fall into, and an empire that rises and burns as you scroll.**
+**A museum you walk through. A painting you fall into. An empire that rises, burns and goes quiet, at the speed of your own hand.**
 
-![React 19](https://img.shields.io/badge/React_19-0f0b08?style=for-the-badge&logo=react&logoColor=fbf8ee)
-![TypeScript](https://img.shields.io/badge/TypeScript-0f0b08?style=for-the-badge&logo=typescript&logoColor=fbf8ee)
-![Vite 8](https://img.shields.io/badge/Vite_8-0f0b08?style=for-the-badge&logo=vite&logoColor=fbf8ee)
-![three.js r186](https://img.shields.io/badge/three.js_r186-0f0b08?style=for-the-badge&logo=threedotjs&logoColor=fbf8ee)
-![WebGL 2](https://img.shields.io/badge/WebGL_2-0f0b08?style=for-the-badge&logo=webgl&logoColor=fbf8ee)
+<a href="https://temurbek2310.github.io/romanese/"><img src="docs/images/enter.webp" alt="Enter the hall: open the live site" width="260"></a>
 
-[**The idea**](#the-idea) &nbsp;·&nbsp; [**The journey**](#the-journey) &nbsp;·&nbsp; [**Run it**](#run-it) &nbsp;·&nbsp; [**Make it yours**](#make-it-yours) &nbsp;·&nbsp; [**How it works**](#how-it-works)
+<sub>Best on a large screen, with sound. Scroll slowly.</sub>
 
 <br>
 
-<img src="docs/images/preview.webp" alt="Animated preview: the camera crosses a museum hall, dives into the painting, passes through noon, storm and moonrise, and returns to the hall in ruins" width="100%">
+[The idea](#the-idea) &nbsp;·&nbsp; [The journey](#the-journey) &nbsp;·&nbsp; [The details](#the-details) &nbsp;·&nbsp; [Run it](#run-it) &nbsp;·&nbsp; [Make it yours](#make-it-yours) &nbsp;·&nbsp; [How it works](#how-it-works)
 
 </div>
 
@@ -24,88 +20,62 @@
 
 ## The idea
 
-Between 1833 and 1836 the American painter **Thomas Cole** painted one imaginary city five times, from wilderness to ruin. He called the series *The Course of Empire*.
+In the 1830s the American painter **Thomas Cole** painted one imaginary city five times, from wilderness to ruin. He called the series *The Course of Empire*.
 
-This website takes the last three canvases and joins them into **one continuous film that you control with your scroll wheel**. You begin in a quiet museum. You scroll, the camera glides up to the frame, and it doesn't stop: it goes *into* the painting. The harbour starts to move. Then the sky changes.
+This website takes the last three canvases and joins them into **one continuous film that you play by scrolling**. You begin in a quiet museum. The camera glides up to the frame, and it doesn't stop: it goes *into* the painting. The harbour starts to move. Then the sky changes.
 
-You don't need to know anything about art or code to enjoy it. Open it, turn the sound on, and scroll slowly.
+You don't need to know anything about art to enjoy it, or about code.
+
+<img src="docs/images/preview.webp" alt="Animated preview: crossing the hall, diving into the painting, noon, storm, moonrise, and back out into the ruined hall" width="100%">
 
 <br>
 
 ## The journey
 
-<img src="docs/images/timeline.webp" alt="Timeline of the experience: the hall, Consummation, Destruction, Desolation, the ruins, and the hall rebuilt" width="100%">
+<img src="docs/images/1-hall.webp" alt="I. The hall, 0 to 9 seconds. A museum at night. One painting, four lamps, and a rope you are about to fly over." width="100%">
+
+<img src="docs/images/2-noon.webp" alt="II. Noon, 9 to 22 seconds. A city that has everything, and believes it always will." width="100%">
+
+<img src="docs/images/3-storm.webp" alt="III. Storm, 22 to 33 seconds. Same harbour. Same bridge. The enemy is inside the walls." width="100%">
+
+<img src="docs/images/4-moonrise.webp" alt="IV. Moonrise, 33 to 43 seconds. One column stands where the city did. A bird has nested on top." width="100%">
+
+<img src="docs/images/5-ruins.webp" alt="V. The ruins, 43 to 61 seconds. You step back out, and the museum has fallen too." width="100%">
+
+Keep scrolling and the hall rebuilds itself around you, until you are standing exactly where you began. **The page is a circle.**
 
 <br>
 
-### I. The hall
+### The whole film, in one picture
 
-A real 3D room: marble floor, columns, busts in their niches, dust in the lamplight. Rest your mouse on the painting and the cursor politely becomes *"Please do not touch!"*
+All 837 frames you scroll through, each squeezed to a single sliver of colour and laid side by side. You can watch the light leave the city.
 
-<img src="docs/images/hall.webp" alt="The museum hall with The Consummation of Empire in a gilded frame behind a rope" width="100%">
-
-### II. Noon: *The Consummation of Empire*
-
-<table>
-<tr>
-<td width="50%"><img src="docs/images/noon.webp" alt="Ships in the marble harbour at noon"></td>
-<td width="50%"><img src="docs/images/conqueror.webp" alt="The conqueror in red, riding an elephant"></td>
-</tr>
-<tr>
-<td>A city that has everything, and believes it always will.</td>
-<td>The conqueror crosses the bridge. Nobody is looking at the sky.</td>
-</tr>
-</table>
-
-### III. Storm: *Destruction*
-
-<table>
-<tr>
-<td width="50%"><img src="docs/images/storm.webp" alt="The same harbour under a storm, burning"></td>
-<td width="50%"><img src="docs/images/guardian.webp" alt="The headless statue of a warrior above the burning city"></td>
-</tr>
-<tr>
-<td>Same harbour. Same bridge. An enemy fleet is inside the walls.</td>
-<td>The headless guardian still strides forward, defending nothing.</td>
-</tr>
-</table>
-
-### IV. Moonrise: *Desolation*
-
-<table>
-<tr>
-<td width="50%"><img src="docs/images/column.webp" alt="One last column standing under the moon"></td>
-<td width="50%"><img src="docs/images/ruin.webp" alt="The museum hall in ruins, with the words Every empire believes it is the exception"></td>
-</tr>
-<tr>
-<td>One column stands where the city did. A bird has nested on top.</td>
-<td>You step back out, and the museum has fallen too.</td>
-</tr>
-</table>
-
-Keep scrolling and the hall rebuilds itself around you. The end is the beginning: **the page is a perfect circle.**
+<img src="docs/images/barcode.webp" alt="A strip of colour made from 837 film frames: pale gold at noon, dark green and ember in the storm, blue mist, then dusk" width="100%">
 
 <br>
 
-## What's inside
+## The details
 
-| | |
-|:--|:--|
-| **A true 3D museum** | Modelled in three.js with a mirrored floor, volumetric fog, soft shadows and drifting dust. |
-| **A film under your finger** | Three chapters at 24 frames per second, played forwards or backwards by scrolling. |
-| **A dive with no cut** | The film's first frames are aligned to the painting itself, so you never see the switch. |
-| **Sound that follows the story** | Noon, storm and night cross-fade as you travel. One click turns it off. |
-| **The original paintings** | Open any canvas in full, with its date, size, collection and history. |
-| **Fits your machine** | Seven quality levels, chosen automatically while the page loads. |
-| **Considerate** | Honours "reduce motion", and shows a clear note where WebGL 2 is missing. |
+<table>
+<tr>
+<td width="50%" valign="top"><img src="docs/images/hall.webp" alt="The opening screen in the museum hall"><br><b>A real 3D room</b><br>Mirrored marble, fog on the floor, dust in the lamplight. Point at the painting and the cursor says <i>“Please do not touch!”</i></td>
+<td width="50%" valign="top"><img src="docs/images/conqueror.webp" alt="The conqueror riding an elephant, with chapter thumbnails below"><br><b>A film under your finger</b><br>24 frames for every second. Scroll back and time runs backwards.</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><img src="docs/images/guardian.webp" alt="The headless guardian above the burning city"><br><b>Sound that knows where you are</b><br>Noon, storm and night cross-fade as you travel. One click turns it off.</td>
+<td width="50%" valign="top"><img src="docs/images/column.webp" alt="The last column under the moon, with the painting card at top right"><br><b>The originals, always close</b><br>Open any canvas in full, with its date, size, collection and story.</td>
+</tr>
+</table>
 
 <img src="docs/images/devices.webp" alt="The site on a desktop, a tablet and a phone, each with its own layout" width="100%">
+
+**It adapts to you.** Phones and tablets have their own layouts, and phones load a lighter film. Seven quality levels fit the hall to your machine while the page loads. “Reduce motion” is respected, and a browser without WebGL 2 gets a clear note instead of a blank page.
 
 <br>
 
 ## Run it
 
-You need [Node.js](https://nodejs.org) 20.19+ or 22.12+. Then, in a terminal:
+You need [Node.js](https://nodejs.org) 20.19+ or 22.12+.
 
 ```bash
 git clone https://github.com/temurbek2310/romanese.git
@@ -125,9 +95,6 @@ npm run dev
 
 Open **http://localhost:5173**, wait for the counter to reach 100, and press **Enter**.
 
-> [!TIP]
-> Best on a large screen with sound on. About 50 MB of film loads first on a computer or tablet; phones get a lighter version.
-
 | Command | What it does |
 |:--|:--|
 | `npm run dev` | Starts the site on your computer |
@@ -135,13 +102,24 @@ Open **http://localhost:5173**, wait for the counter to reach 100, and press **E
 | `npm run preview` | Shows the finished site locally |
 | `npm run lint` | Checks code quality |
 
+<details>
+<summary><b>Put it online</b></summary>
+
+<br>
+
 **Putting it online with GitHub Pages:** in **Settings → Pages**, set the source to **GitHub Actions**. Every push to `main` then builds and publishes the site by itself (`.github/workflows/pages.yml`).
 
 **Anywhere else:** run the build and upload `dist/` (about 90 MB) to any static host. It also works from a sub-folder. It must be served over HTTP(S); opening `index.html` by double-clicking won't work.
 
+</details>
+
 <br>
 
 ## Make it yours
+
+The whole look rests on two typefaces and two colours. Everything else comes from the paintings.
+
+<img src="docs/images/type.webp" alt="Type and colour: Cormorant Unicase for titles, Geist for everything else, paper #fbf8ee and ink #0f0b08" width="100%">
 
 | To change… | Edit |
 |:--|:--|
@@ -151,32 +129,15 @@ Open **http://localhost:5173**, wait for the counter to reach 100, and press **E
 | Page title and sharing preview | `index.html` |
 | Paintings, film, sound and fonts | `public/assets/` |
 
-Texts are timed in seconds of film, so `at('ch2', 5.9)` means "5.9 seconds into the storm".
-
-**The palette**
-
-| Ink | Paper |
-|:--:|:--:|
-| ![#0f0b08](https://img.shields.io/badge/%230f0b08-0f0b08?style=for-the-badge) | ![#fbf8ee](https://img.shields.io/badge/%23fbf8ee-fbf8ee?style=for-the-badge) |
-
-Titles are set in **Cormorant Unicase**, everything else in **Geist**.
+Texts are timed in seconds of film, so `at('ch2', 5.9)` means “5.9 seconds into the storm”.
 
 <br>
 
 ## How it works
 
-```mermaid
-flowchart LR
-    A([Your scroll]) --> B[Timeline<br/>60.68 s]
-    B --> C[Camera<br/>through the 3D hall]
-    B --> D[Film<br/>24 fps frames]
-    B --> E[Texts, card, rail]
-    B --> F[Sound<br/>three loops]
-    C --> G[[One WebGL canvas]]
-    D --> G
-```
+<img src="docs/images/how-it-works.webp" alt="Your scroll moves one clock, a timeline of 60.68 seconds, which drives the camera, the film, the words and the sound" width="100%">
 
-React draws the page once and steps aside. A plain JavaScript engine then turns your scroll position into a moment on a 60-second timeline, and every part of the page reads from that same clock.
+**React 19** and **TypeScript** draw the page once and step aside. From then on a plain JavaScript engine built on **three.js** turns your scroll position into a moment in time, and every part of the page reads from that one clock. The hall and the film share a single WebGL canvas, which is why you never see a cut between them. **Vite 8** builds it all.
 
 <details>
 <summary><b>Project structure</b></summary>
@@ -216,15 +177,11 @@ The engine finds page elements by `id`, class and `data-*` attributes, so keep t
 ## Credits
 
 - **Paintings:** Thomas Cole, *The Consummation of Empire*, *Destruction* and *Desolation*, 1835–36. Public domain. The originals are at The New York Historical, New York.
-- **3D:** [three.js](https://threejs.org), MIT licence. Bust: "Marble Bust 01" by [Poly Haven](https://polyhaven.com), CC0.
+- **3D:** [three.js](https://threejs.org), MIT licence. Bust: “Marble Bust 01” by [Poly Haven](https://polyhaven.com), CC0.
 - **Fonts:** Cormorant Unicase and Geist, SIL Open Font License. Licence texts are in `public/assets/fonts/`.
 
-The film is an interpretation of the paintings, not a reproduction of them.
+The film, and the scenes from it on this page, are an interpretation of the paintings, not reproductions of them.
 
 <br>
 
-<div align="center">
-
-*Every empire believes it is the exception.*
-
-</div>
+<a href="https://temurbek2310.github.io/romanese/"><img src="docs/images/ending.webp" alt="Every empire believes it is the exception." width="100%"></a>
