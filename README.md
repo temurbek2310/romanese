@@ -135,7 +135,9 @@ Open **http://localhost:5173**, wait for the counter to reach 100, and press **E
 | `npm run preview` | Shows the finished site locally |
 | `npm run lint` | Checks code quality |
 
-**Putting it online:** run the build and upload `dist/` (about 90 MB) to any static host. It also works from a sub-folder. It must be served over HTTP(S); opening `index.html` by double-clicking won't work.
+**Putting it online with GitHub Pages:** in **Settings → Pages**, set the source to **GitHub Actions**. Every push to `main` then builds and publishes the site by itself (`.github/workflows/pages.yml`).
+
+**Anywhere else:** run the build and upload `dist/` (about 90 MB) to any static host. It also works from a sub-folder. It must be served over HTTP(S); opening `index.html` by double-clicking won't work.
 
 <br>
 
