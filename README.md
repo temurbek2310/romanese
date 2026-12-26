@@ -182,6 +182,12 @@ The engine finds page elements by `id`, class and `data-*` attributes, so keep t
 
 The film, and the scenes from it on this page, are an interpretation of the paintings, not reproductions of them.
 
+## Licence
+
+The code is available under the [MIT License](LICENSE).
+
+The licence does not cover the film, sound and pictures in `public/assets` and `docs/images`. Cole's original paintings are in the public domain, and three.js, the Poly Haven bust and the fonts keep their own licences.
+
 <br>
 
 <a href="https://temurbek2310.github.io/romanese/"><img src="docs/images/ending.webp" alt="Every empire believes it is the exception." width="100%"></a>
